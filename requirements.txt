@@ -1,0 +1,9 @@
+streamlit>=1.50.0
+pandas
+numpy
+scikit-learn==1.6.1
+joblib
+emoji
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers
