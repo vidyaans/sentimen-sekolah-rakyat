@@ -397,8 +397,7 @@ pita = f'<span style="background:{WARNA["Negatif"]}"></span><span style="backgro
 st.markdown(rapat(f"""
 <div class="hero">
   <h1 class="judul-utama">Sentimen Program Sekolah Rakyat</h1>
-  <p class="pengantar">Tempel komentar YouTube tentang Sekolah Rakyat, lalu lihat apakah nadanya mendukung,
-  mengkritik, atau netral. Model dilatih dari komentar masyarakat yang diberi label secara manual.</p>
+  <p class="pengantar">Tempel komentar YouTube tentang Sekolah Rakyat, lalu lihat apakah nadanya mendukung, mengkritik, atau netral. Model dilatih dari komentar masyarakat yang diberi label secara manual.</p>
   <div class="pita">{pita}</div>
 </div>"""), unsafe_allow_html=True)
 
